@@ -154,7 +154,6 @@ ul {
 
 .card:hover .card__overlay {
   opacity: 1;
-  cursor: pointer;
 }
 
 .card__socials {
@@ -171,6 +170,7 @@ ul {
   align-items: center;
   justify-content: center;
   color: #FFFFFF;
+  cursor: pointer;
 }
 
 .socials__link:hover {
@@ -218,6 +218,5 @@ ul {
 
 .socials__link--mod:hover {
   background-color: #18B5DC;
-  border: 1px solid #18B5DC;
   color: #FFFFFF;
 }
